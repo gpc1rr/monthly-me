@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Message</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/onsenui/css/onsenui.css">
+  <link rel="stylesheet" href="https://unpkg.com/onsenui/css/onsen-css-components.min.css">
+  <script src="https://unpkg.com/onsenui/js/onsenui.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   <ons-page>
+<ons-toolbar class="toolbar">
+        <div class="left">
+            <ons-back-button class="white-back" onclick="location.href='index.html'"></ons-back-button>
+        </div>
+      <div class="center">New Monthly Message</div>
+    </ons-toolbar>
+    <section class="content form-page">
+    <br>
+<br>
+<br>
+      <label>Month</label>
+      <select id="month">
+        <option>January</option>
+<option>February</option>
+<option>March</option>
+<option>April</option>
+<option>May</option>
+<option>June</option>
+<option>July</option>
+<option>August</option>
+<option>September</option>
+<option>October</option>
+<option>November</option>
+<option>December</option>
+      </select>
+
+      <label>Mental & Emotional</label>
+      <textarea id="mental" placeholder="How did you feel this month?"></textarea>
+
+      <label>Study / Work</label>
+      <textarea id="study" placeholder="What did you achieve?"></textarea>
+
+      <label>Good Moments</label>
+      <textarea id="good" placeholder="Happy moments and small wins"></textarea>
+
+      <ons-button modifier="large" onclick="saveMessage()">
+        Save Message
+      </ons-button>
+     
+  
+
+    </section>
+
+  </ons-page>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
