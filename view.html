@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Messages</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/onsenui/css/onsenui.css">
+  <link rel="stylesheet" href="https://unpkg.com/onsenui/css/onsen-css-components.min.css">
+  <script src="https://unpkg.com/onsenui/js/onsenui.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <ons-page onload="viewpage">
+
+    <ons-toolbar class="toolbar">
+        <div class="left">
+            <ons-back-button class="white-back" onclick="location.href='index.html'"></ons-back-button>
+        </div>
+      <div class="center">My Messages</div>
+    </ons-toolbar>
+<br>
+<br>
+<br>
+    <section id="messagesContainer" class="content messages-page">
+      
+    </section>
+
+  </ons-page>
+
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener('init', function(event) {
+      if (event.target.id === 'viewPage') {
+        showMessages();
+      }
+    });
+  </script>
+</body>
+</html>

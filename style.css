@@ -1,0 +1,90 @@
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f0fa;
+}
+
+
+.toolbar {
+  background: linear-gradient(90deg, #9c70b1, #c95baf);
+}
+
+ons-toolbar .center {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+
+.content {
+  padding: 20px;
+  text-align: center;
+}
+
+
+.home h2 {
+  margin-top: 20px;
+  color: #3b2d4a;
+}
+
+.intro {
+  margin: 15px 0 25px;
+  font-size: 14px;
+}
+
+
+.form-page label {
+  display: block;
+  text-align: left;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+
+ons-button {
+  margin-top: 25px;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #9c70b1, #c95baf);
+  color: white;
+  font-size: 14px;
+  transition: transform 0.3s;
+}
+
+ons-button:hover {
+  transform: scale(1.05);
+}
+
+
+.messages-page ons-card {
+  margin-bottom: 15px;
+}
+
+.hint {
+  color: #777;
+  font-size: 13px;
+}
+
+ons-back-button {
+  color: white !important;
+}
+
+.back-button__label,
+.back-button__icon {
+  color: white !important;
+}
+
+
+ons-toolbar * {
+  color: white !important;
+  fill: white !important;
+}
